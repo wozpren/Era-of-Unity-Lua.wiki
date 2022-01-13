@@ -1,1 +1,1 @@
-                                  Welcome to the Era-of-Unity-Lua wiki!
+# Welcome to the Era-of-Unity-Lua wiki!
